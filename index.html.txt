@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>منصة تكوين للتوظيف</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>منصة تكوين للتوظيف</h1>
+    <p>فرصتك تبدأ هنا – للشركات والباحثين عن عمل</p>
+  </header>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="jobs.html">الوظائف</a>
+    <a href="companies.html">تسجيل الشركات</a>
+    <a href="jobseekers.html">تسجيل الباحثين</a>
+  </nav>
+
+  <main>
+    <h2>أهلاً بك في تكوين</h2>
+    <p>منصة رقمية تربط بين الشركات والباحثين عن عمل بسهولة واحترافية.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 منصة تكوين – جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>

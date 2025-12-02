@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الباحثين عن عمل - منصة تكوين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>تسجيل الباحثين عن عمل</h1>
+    <p>سجّل بياناتك وابحث عن فرصتك عبر منصة تكوين</p>
+  </header>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="jobs.html">الوظائف</a>
+    <a href="companies.html">تسجيل الشركات</a>
+    <a href="jobseekers.html">تسجيل الباحثين</a>
+  </nav>
+
+  <form style="max-width:600px;margin:30px auto;background:white;padding:25px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <label>الاسم الكامل</label>
+    <input type="text" required>
+    <label>البريد الإلكتروني</label>
+    <input type="email" required>
+    <label>رقم الهاتف</label>
+    <input type="tel" required>
+    <label>المجال المهني</label>
+    <select>
+      <option>تقنية</option>
+      <option>تصميم</option>
+      <option>موارد بشرية</option>
+      <option>مبيعات</option>
+      <option>أخرى</option>
+    </select>
+    <label>سنوات الخبرة</label>
+    <input type="number" min="0" max="40">
+    <label>رفع السيرة الذاتية</label>
+    <input type="file">
+    <button type="submit">إرسال الطلب</button>
+  </form>
+
+  <footer>
+    <p>© 2025 منصة تكوين – جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
